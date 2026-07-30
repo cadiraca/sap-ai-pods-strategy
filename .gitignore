@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets — NEVER commit (per workspace red line)
+.env
+.env.*
+*.env
+*.pem
+*.key
+credentials.*
+secrets.*
+
+# Working / scratch
+tmp/
+scratch/
+drafts/
+
+# Generated docs that we don't want tracked yet (uncomment when produced)
+# pdf/
+# artifacts/
