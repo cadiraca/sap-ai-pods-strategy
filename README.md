@@ -1,44 +1,66 @@
 # SAP AI Pods Strategy — Practice Restructure Plan
 
 **Owner:** Carlos Diego Ramírez (cadiraca)
-**Status:** Planning · resume from `docs/conversation-2026-07-29.md` tomorrow
+**Status:** Plan · vision locked, connector architecture drafted, strategy doc pending
 **GitHub:** https://github.com/cadiraca/sap-ai-pods-strategy
-**CrownLibrary source:** doc `184dea67-0ae4-4081-82e2-30375e6f4ade` (Pitch Brief v3, §1.2 is what triggered this)
+**CrownLibrary source (predecessor):** Pitch Brief v3 doc `184dea67-0ae4-4081-82e2-30375e6f4ade`
+
+---
 
 ## What's in this repo
 
 | File | Purpose |
 |---|---|
 | `README.md` | This file — orientation |
-| `.devstate.md` | Cheap-resume file. Read THIS first on next session (~200 tokens) |
-| `docs/conversation-2026-07-29.md` | Full conversation log from the night this started. The source of truth until the plan is drafted. |
-| `docs/plan-to-draft.md` | Skeleton of the plan to draft tomorrow. Three tracks (A/B/C), placeholders for each section. |
-| `docs/pod-1-abap-understanding.md` | Pod 1 spec as Carlos defined it on 2026-07-29. |
+| `.devstate.md` | **Cheap-resume file. Read THIS first on next session (~200 tokens)** |
+| `docs/vision.md` | **LOCKED v1.** Library-first headline + Core Ideology + Envisioned Future + Moore's tests. |
+| `docs/conversation-2026-07-29.md` | Wed-night conversation log. Source of truth for original framing. |
+| `docs/conversation-2026-07-31.md` | Fri conversation log. Source of truth for today's work (Vision method, AI Pods Handbook intake, layer model, Context Packs, repos, 95/75 rule, Connector). |
+| `docs/architecture-connector.md` | **Track C central artifact.** SPC ↔ Stepwise Connector design with two-repo pattern + 95/75 rule applied + open architectural questions. |
+| `docs/strategy-skeleton.md` | Outline of the strategy doc to draft on Monday. NOW / NEXT / SUCCESS FIRST structure. |
+| `docs/open-questions.md` | D1-D13 standing list of pending decisions. Pick ONE per session. |
+| `docs/plan-to-draft.md` | Original Wed-night plan skeleton. **Superseded by `strategy-skeleton.md`.** Kept for reference. |
+| `docs/pod-1-abap-understanding.md` | Wed-night Pod 1 spec. **Superseded** (ABAP Understanding is now Stream 1, not Pod 1). Kept for reference. |
+| `research/01-what-is-ai-pod.md` | Sub-agent synthesis: What an AI Pod is (and isn't). |
+| `research/02-ai-manifesto.md` | Sub-agent synthesis: AI Manifesto + operating philosophy. |
+| `research/03-delivery-model-change.md` | Sub-agent synthesis: OLD vs NEW delivery model. |
+| `research/04-engagement-shape.md` | Sub-agent synthesis: How an engagement now looks. |
+| `research/05-calibration-process.md` | Sub-agent synthesis: Setup, workflow, calibration. |
+
+---
 
 ## The shape (one-paragraph summary)
 
-The plan has **two parallel tracks, coupled by a bridge**:
+**Vision (locked):** Globant SAP delivers every project through the AI Pods production system — a living library of Streams, gated by Domain Experts, calibrated by every run.
 
-- **Track A — Productize the Pods (external, customer-facing).** Pod 1 = ABAP Understanding. Outcome + subscription pricing. Pods 2..N to be sequenced.
-- **Track B — AI-first practice restructure (internal).** Every Globant SAP project runs AI-first. New roles (Pod Operator, SME Reviewer), new KPIs, new incentives, new training cadence.
-- **Track C — The bridge.** Internal Pod runs become proof points for external pitches. Internal practitioners become first SME reviewers. Internal data becomes the case-study bank.
+**Three tracks:**
+- **Track A — External SAP Pod productization.** Package the AI Pods production system for SAP customers. Stream 1 = ABAP Understanding.
+- **Track B — Internal SAP practice restructure.** Adopt the AI Pods model across the SAP practice. New roles (AI Pod Architect, Domain Expert), new KPIs (VTU, token efficiency, validation rate), new training cadence.
+- **Track C — Bridge = SPC ↔ Stepwise Connector.** Internal SAP practitioners curate Context Packs from SPC knowledge. Context Packs flow into Streams via PR. Internal Context Packs → external Playlists. Internal runs → external case studies.
 
-Vision (kept from Pitch Brief v3 §1.2, Carlos said it's fine): *"Globant SAP delivers every SAP project through a library of reusable AI Pods — pre-trained capabilities our consultants run on every engagement, in any SAP environment, delivering outcomes the customer engages without owning the underlying tools."*
+**Target:** 2030 — every Globant SAP delivery in every engagement, in any SAP environment, runs through the reusable AI Pod library.
 
-## Open questions for tomorrow (see `.devstate.md` for the cheap resume list)
-
-1. Shape of the plan — strategy doc, Globant SVP deck, or working paper?
-2. Working style — async (I propose, you react), whiteboard (we talk, I capture), or interview mode (I ask, you answer, I draft)?
-3. Pod 2..N sequence (likely Spec Discovery next, paired with Pod 1 — but not decided)
-4. Subscription pricing model details (per-bundle fee + ongoing subscription = what exactly?)
-5. SME Reviewer role definition (which band? dedicated or rotation? reporting line?)
-6. AI-first KPIs — which 3-4 metrics actually move the needle for the practice?
-7. Globant internal politics / sequencing — who needs to bless the restructure before it's announced?
-8. Counterpart, BYOAI gateway, Stepwise — current live status (existing open questions from Pitch Brief §8)
+---
 
 ## Conventions
 
-- This is **personal repo** (`cadiraca`), not work. SSH key `~/.ssh/id_ed25519`, host `github.com`.
+- Personal repo (`cadiraca`), not work. SSH key `~/.ssh/id_ed25519`, host `github.com`.
 - Spec-Driven Development applies. SPECIFY → PLAN → TASKS → IMPLEMENT → VERIFY.
 - Secrets stay in CrownVault. Never paste API keys here.
-- When we resume tomorrow, read `.devstate.md` first (~200 tokens), not the whole repo.
+- When resuming, read `.devstate.md` first (~200 tokens), not the whole repo.
+- Vision is locked in `docs/vision.md`. Do not edit without Carlos.
+
+---
+
+## How to resume Monday
+
+```bash
+cd ~/repos/sap-ai-pods-strategy
+git pull --rebase
+# Read .devstate.md
+# Read docs/vision.md (LOCKED)
+# Read docs/open-questions.md — pick ONE to resolve
+# Read docs/strategy-skeleton.md — outline to fill in
+# Read docs/architecture-connector.md — Track C design
+# Read docs/conversation-2026-07-31.md — only if you need full context
+```
