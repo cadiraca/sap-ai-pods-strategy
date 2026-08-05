@@ -10,7 +10,7 @@
 ```markdown
 # SAP AI Pods Strategy — Plan to 2030
 
-## Vision
+## Direction
 [one line — the locked headline]
 
 > Globant SAP delivers every project through the AI Pods production system
@@ -82,7 +82,7 @@ Top 4-5 KPIs (candidate list — see [D6]):
   - Validation Latency (with rushedReviewFlag alert)
 
 ## What we won't compromise (Core Ideology)
-[from vision.md]
+[from direction.md]
   - AI executes; humans validate. Not the other way around.
   - Globant SAP's expertise is the asset. The library compounds it.
   - Tools serve the library; the library never serves a tool.
@@ -100,7 +100,7 @@ See: docs/open-questions.md
   - D9-D13 — Connector specifics
 
 ## Cross-references
-  - Vision: docs/vision.md
+  - Direction: docs/direction.md
   - Connector architecture: docs/architecture-connector.md
   - Open questions: docs/open-questions.md
   - Conversations: docs/conversation-2026-07-29.md, docs/conversation-2026-07-31.md
@@ -112,7 +112,7 @@ See: docs/open-questions.md
 ## What to do on Monday
 
 1. Read `.devstate.md` (orientation)
-2. Read `docs/vision.md` (the locked headline + scaffolding)
+2. Read `docs/direction.md` (the locked headline + scaffolding)
 3. Read this skeleton (`docs/strategy-skeleton.md`)
 4. Read `docs/open-questions.md` — pick ONE to resolve
 5. Draft the strategy doc by filling in this skeleton

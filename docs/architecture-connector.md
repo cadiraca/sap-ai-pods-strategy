@@ -199,5 +199,5 @@ Without the connector, Tracks A and B have no physical mechanism to interact. Th
   - `docs/04-framework/06-human-supervision-qa.md` (95/75 + Tri-state Filter)
   - `docs/06-tools-platforms/06-git-branching-and-glob-ai-code-sync.md` (two-repo pattern)
   - `docs/05-delivery/06-calibration-cycle.md` (`@calibration` tags, Context Pack updates)
-- **Vision:** `docs/vision.md` (the headline + scaffolding)
+- **Direction:** `docs/direction.md` (the headline + scaffolding)
 - **Decision log:** see `docs/conversation-2026-07-31.md` → Decisions locked L14, L15

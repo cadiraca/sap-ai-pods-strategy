@@ -1,7 +1,7 @@
 # SAP AI Pods Strategy — Practice Restructure Plan
 
 **Owner:** Carlos Diego Ramírez (cadiraca)
-**Status:** Plan · vision locked, connector architecture drafted, strategy doc pending
+**Status:** Plan · direction locked, connector architecture drafted, strategy doc pending
 **GitHub:** https://github.com/cadiraca/sap-ai-pods-strategy
 **CrownLibrary source (predecessor):** Pitch Brief v3 doc `184dea67-0ae4-4081-82e2-30375e6f4ade`
 
@@ -13,7 +13,7 @@
 |---|---|
 | `README.md` | This file — orientation |
 | `.devstate.md` | **Cheap-resume file. Read THIS first on next session (~200 tokens)** |
-| `docs/vision.md` | **LOCKED v1.** Library-first headline + Core Ideology + Envisioned Future + Moore's tests. |
+| `docs/direction.md` | **LOCKED v1.** Direction (one line) + Operating Principles (policy-derived) + 2030 Target. SAP practitioners implement policy, not author vision. |
 | `docs/conversation-2026-07-29.md` | Wed-night conversation log. Source of truth for original framing. |
 | `docs/conversation-2026-07-31.md` | Fri conversation log. Source of truth for today's work (Vision method, AI Pods Handbook intake, layer model, Context Packs, repos, 95/75 rule, Connector). |
 | `docs/architecture-connector.md` | **Track C central artifact.** SPC ↔ Stepwise Connector design with two-repo pattern + 95/75 rule applied + open architectural questions. |
@@ -31,7 +31,7 @@
 
 ## The shape (one-paragraph summary)
 
-**Vision (locked):** Globant SAP delivers every project through the AI Pods production system — a living library of Streams, gated by Domain Experts, calibrated by every run.
+**Direction (locked):** Globant SAP delivers every project through the AI Pods production system — a living library of Streams, gated by Domain Experts, calibrated by every run.
 
 **Three tracks:**
 - **Track A — External SAP Pod productization.** Package the AI Pods production system for SAP customers. Stream 1 = ABAP Understanding.
@@ -48,7 +48,7 @@
 - Spec-Driven Development applies. SPECIFY → PLAN → TASKS → IMPLEMENT → VERIFY.
 - Secrets stay in CrownVault. Never paste API keys here.
 - When resuming, read `.devstate.md` first (~200 tokens), not the whole repo.
-- Vision is locked in `docs/vision.md`. Do not edit without Carlos.
+- Direction is locked in `docs/direction.md`. Do not edit without Carlos.
 
 ---
 
@@ -58,7 +58,7 @@
 cd ~/repos/sap-ai-pods-strategy
 git pull --rebase
 # Read .devstate.md
-# Read docs/vision.md (LOCKED)
+# Read docs/direction.md (LOCKED)
 # Read docs/open-questions.md — pick ONE to resolve
 # Read docs/strategy-skeleton.md — outline to fill in
 # Read docs/architecture-connector.md — Track C design

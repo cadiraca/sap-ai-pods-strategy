@@ -117,7 +117,7 @@ See `docs/architecture-connector.md` for the full architecture. Open questions s
 
 When resuming on Monday:
 1. Read `.devstate.md` first (~200 tokens — orientation)
-2. Read `docs/vision.md` (~600 tokens — locked headline + scaffolding)
+2. Read `docs/direction.md` (~600 tokens — locked headline + scaffolding)
 3. Read `docs/open-questions.md` (this file — what to decide next)
 4. Pick ONE open question to resolve per session
 5. Update this doc as decisions are made (mark RESOLVED with date + decision)
