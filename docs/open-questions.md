@@ -27,19 +27,14 @@ The list of decisions still pending. Each one is a candidate for the next conver
 ### D3 — Stream 2..N sequence (after ABAP Understanding)
 
 - **Question:** What Streams ship after ABAP Understanding (Stream 1)?
-- **Likely candidates:** Spec Discovery (SPC + SCR), Code Modernization (Clean Core migration), Testing, Architecture, Product Definition.
+- **🟡 DRAFT CALL in `docs/strategy.md` (2026-08-04):** ABAP → Spec Discovery (SPC+SCR) → Code Modernization (Clean Core) → Testing → Architecture → Product Definition. *Carlos to challenge.*
 - **Blocker:** Need Stream-by-Stream market validation. What SAP pain do customers articulate first?
-- **Default if no input:** ABAP Understanding first (Carlos's original Pod 1), then Spec Discovery (SPC + SCR pairing).
 
 ### D4 — Subscription pricing model details
 
 - **Question:** What exactly does the customer buy?
 - **Known from handbook:** VTU (Validated Throughput Unit) = unit of sale. Subscription = fixed monthly fee, 20% below equivalent T&M. Anti-Padding Guarantee = vendor absorbs wasted tokens. eFTE concept for procurement translation.
-- **Unknowns:**
-  - Per-Stream subscription or bundled Playlist subscription?
-  - Minimum commitment (months)?
-  - Volume tiers (X VTUs/month, Y VTUs/month, Z VTUs/month)?
-  - What happens at the Circuit Breaker threshold?
+- **🟡 DRAFT CALL in `docs/strategy.md` (2026-08-04):** Bundle per Playlist (not per-Stream), 12-month min commitment, 3 tiers (SMB / Mid / Enterprise), Anti-Padding Guarantee + Circuit Breaker at 2× weekly average. *Carlos to challenge.*
 - **Blocker:** Need pilot customer data to calibrate.
 
 ---
@@ -50,11 +45,7 @@ The list of decisions still pending. Each one is a candidate for the next conver
 
 - **Question:** What band? Dedicated or rotation? Reporting line? Capacity model?
 - **Known from handbook:** DE is certified on a **Stream**, not on individual Capabilities. Multiple DEs per Stream (specialization by Capability, sub-area, SAP module, or apprenticeship).
-- **Unknowns:**
-  - **Band:** Senior SAP consultants (current "Lead" / "Architect" level) or new band?
-  - **Dedication:** 100% on AI Pod validation? Or X% validation + Y% billable client work?
-  - **Reporting line:** To SAP Studio Head? To AI Pod Studio Head? Matrix?
-  - **Capacity model:** VTU ceiling per DE per month? (Handbook says <70% comfortable, 70-85% sustainable, 85-95% tight, >95% unsustainable.)
+- **🟡 DRAFT CALL in `docs/strategy.md` (2026-08-04):** Same band as Lead / Architect SAP consultants, 60% validation + 40% billable, matrix report to AI Pod Studio Head, capacity ceiling 75% (per handbook). *Carlos to confirm band, reporting line.*
 - **Blocker:** Globant HR / practice leadership alignment.
 
 ### D6 — AI-first KPIs (top 4-5)
@@ -65,14 +56,13 @@ The list of decisions still pending. Each one is a candidate for the next conver
   3. **Iteration Friction** — `iterationCount` + `wastedTokens`
   4. **VTU Sustainability** — expert utilization vs. ceiling
   5. **Validation Latency** — `humanReviewDurationMs` (with `rushedReviewFlag` alert)
-- **Question:** Which 4-5 actually move the practice needle? Which do we report weekly vs. monthly vs. quarterly?
-- **Anti-pattern KPIs to AVOID:** hours billed, velocity points, sprint burndown (the OLD model).
-- **Default if no input:** Throughput + VTU + Iteration Friction + VTU Sustainability.
+- **🟡 DRAFT CALL in `docs/strategy.md` (2026-08-04):** Primary = Throughput + VTU + Iteration Friction + VTU Sustainability. Validation Latency = secondary alert (Vibe Coding alarm). Anti-pattern KPIs to REPORT only: hours billed, velocity points, sprint burndown. *Carlos to challenge.*
+- **Blocker:** Globant HR / practice leadership alignment.
 
 ### D7 — Globant internal sequencing
 
 - **Question:** Who blesses the restructure first? Practice Head? Studio Partner? AI Pod Studio Head? HR?
-- **Blocker:** Political. Cannot resolve without Carlos's org context.
+- **🟡 DRAFT CALL in `docs/strategy.md` (2026-08-04):** Practice Head → AI Pod Studio Head → Studio Partner (in that order). *Carlos to confirm org politics.*
 
 ### D8 — Status of Counterpart / BYOAI gateway / Stepwise
 

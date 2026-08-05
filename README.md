@@ -1,7 +1,7 @@
 # SAP AI Pods Strategy — Practice Restructure Plan
 
 **Owner:** Carlos Diego Ramírez (cadiraca)
-**Status:** Plan · direction locked, connector architecture drafted, strategy doc pending
+**Status:** Plan · direction locked · strategy doc drafted (awaiting Carlos review)
 **GitHub:** https://github.com/cadiraca/sap-ai-pods-strategy
 **CrownLibrary source (predecessor):** Pitch Brief v3 doc `184dea67-0ae4-4081-82e2-30375e6f4ade`
 
@@ -15,9 +15,9 @@
 | `.devstate.md` | **Cheap-resume file. Read THIS first on next session (~200 tokens)** |
 | `docs/direction.md` | **LOCKED v1.** Direction (one line) + Operating Principles (policy-derived) + 2030 Target. SAP practitioners implement policy, not author vision. |
 | `docs/conversation-2026-07-29.md` | Wed-night conversation log. Source of truth for original framing. |
-| `docs/conversation-2026-07-31.md` | Fri conversation log. Source of truth for today's work (Vision method, AI Pods Handbook intake, layer model, Context Packs, repos, 95/75 rule, Connector). |
+| `docs/conversation-2026-07-31.md` | Fri conversation log. Source of truth for Friday work (Vision method, AI Pods Handbook intake, layer model, Context Packs, repos, 95/75 rule, Connector). |
 | `docs/architecture-connector.md` | **Track C central artifact.** SPC ↔ Stepwise Connector design with two-repo pattern + 95/75 rule applied + open architectural questions. |
-| `docs/strategy-skeleton.md` | Outline of the strategy doc to draft on Monday. NOW / NEXT / SUCCESS FIRST structure. |
+| `docs/strategy.md` | **DRAFT v1 — 2026-08-04.** The plan to 2030. NOW / NEXT / SUCCESS FIRST. DRAFT calls flagged on D3, D4, D5, D6, D7 awaiting Carlos review. |
 | `docs/open-questions.md` | D1-D13 standing list of pending decisions. Pick ONE per session. |
 | `docs/plan-to-draft.md` | Original Wed-night plan skeleton. **Superseded by `strategy-skeleton.md`.** Kept for reference. |
 | `docs/pod-1-abap-understanding.md` | Wed-night Pod 1 spec. **Superseded** (ABAP Understanding is now Stream 1, not Pod 1). Kept for reference. |
